@@ -1,19 +1,35 @@
-# :earth_americas: GDP dashboard template
+# Global GDP Dashboard
 
-A simple Streamlit app showing the GDP of different countries in the world.
+## Overview
+A Streamlit template-based data visualization project for exploring historical gross domestic product (GDP) across countries using World Bank data.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gdp-dashboard-template.streamlit.app/)
+## Features
+- Select countries using country codes.
+- Filter data between 1960 and 2022.
+- Compare GDP trends through an interactive line chart.
+- Display end-year GDP in billions and the ratio to starting-year GDP.
 
-### How to run it on your own machine
+## Technology Stack
+Python, pandas and Streamlit.
 
-1. Install the requirements
+## Data and Workflow
+The application reads `data/gdp_data.csv`, reshapes year columns into a long-format table with pandas melt, converts year values to integers, and filters records by country and year.
 
-   ```
-   $ pip install -r requirements.txt
-   ```
+Source: [World Bank Open Data](https://data.worldbank.org/).
 
-2. Run the app
+## Run Locally
+```bash
+git clone https://github.com/maheshmk30061999-ai/gdp-dashboard.git
+cd gdp-dashboard
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
 
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+## Limitations
+The bundled dataset ends in 2022 and contains missing values. The GDP ratio is not an annual growth rate. Confirm the source indicator and units before drawing economic conclusions.
+
+## Future Improvements
+Refresh the dataset, improve missing-value handling, and add country names and GDP per capita comparisons.
+
+## Attribution
+Based on the [Streamlit GDP dashboard template](https://gdp-dashboard-template.streamlit.app/).
