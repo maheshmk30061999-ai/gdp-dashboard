@@ -3,6 +3,12 @@
 ## Overview
 A Streamlit template-based data visualization project for exploring historical gross domestic product (GDP) across countries using World Bank data.
 
+## Historical data preview
+
+![GDP of six selected countries based on bundled historical data](gdp_comparison.png)
+
+Source check: bundled data contains 266 country/aggregate codes and the indicator GDP (current US$), with years 1960–2022. Values are nominal, not inflation-adjusted; missing observations are not filled. The chart is a historical comparison, not current GDP estimates.
+
 ## Features
 - Select countries using country codes.
 - Filter data between 1960 and 2022.
